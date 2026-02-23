@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Page</title>
+    <link
+      rel="shortcut icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="resources/Logo.svg" alt="logo" />
+    </header>
+
+    <main>
+      <div>
+        <h1>Interested in our business pricing?</h1>
+        <h3>
+          Fill out the form to view details and we'll contact you as soon as
+          possible
+        </h3>
+      </div>
+
+      <div>
+        <form action="#">
+          <div>
+            <div>
+              <label for="name-input">Name</label>
+              <input type="text" name="name-input" id="name-input" />
+            </div>
+
+            <div>
+              <label for="email-input">Company Email</label>
+              <input type="email" name="email-input" id="email-input" />
+            </div>
+          </div>
+
+          <div>
+            <div>
+              <label for="size-input">Company Size</label>
+              <select name="size-input" id="size-input">
+                <option value="50-100">50 - 100 employees</option>
+                <option value="100-200">100 - 200 employees</option>
+                <option value="200-">more than 200 employees</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="subject-input">Subject</label>
+              <select name="subject-input" id="subject-input">
+                <option value="landing-pages">Building landing pages</option>
+                <option value="erp-system">Building ERP systems</option>
+                <option value="tech-support">Giving technical support</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="message-textarea">Message</label>
+            <textarea name="message-textarea" id="message-textarea"></textarea>
+          </div>
+
+          <div>
+            <input type="submit" value="Contact Sales" />
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
