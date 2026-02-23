@@ -9,14 +9,15 @@
       href="resources/favicon.ico"
       type="image/x-icon"
     />
+    <link rel="stylesheet" href="styles/styles.css" />
   </head>
   <body>
     <header>
-      <img src="resources/Logo.svg" alt="logo" />
+      <img src="resources/Logo.svg" alt="logo" class="logo" />
     </header>
 
     <main>
-      <div>
+      <div class="header-container">
         <h1>Interested in our business pricing?</h1>
         <h3>
           Fill out the form to view details and we'll contact you as soon as
@@ -24,23 +25,33 @@
         </h3>
       </div>
 
-      <div>
+      <div class="form-container">
         <form action="#">
-          <div>
-            <div>
-              <label for="name-input">Name</label>
-              <input type="text" name="name-input" id="name-input" />
+          <div class="first-form-container">
+            <div class="name-container">
+              <label for="name-input" class="label-input">Name</label>
+              <input
+                type="text"
+                name="name-input"
+                id="name-input"
+                placeholder="Ethan Johnson"
+              />
             </div>
 
-            <div>
-              <label for="email-input">Company Email</label>
-              <input type="email" name="email-input" id="email-input" />
+            <div class="email-container">
+              <label for="email-input" class="label-input">Company Email</label>
+              <input
+                type="email"
+                name="email-input"
+                id="email-input"
+                placeholder="ethan@johnson.com"
+              />
             </div>
           </div>
 
-          <div>
-            <div>
-              <label for="size-input">Company Size</label>
+          <div class="second-form-container">
+            <div class="size-container">
+              <label for="size-input" class="label-input">Company Size</label>
               <select name="size-input" id="size-input">
                 <option value="50-100">50 - 100 employees</option>
                 <option value="100-200">100 - 200 employees</option>
@@ -48,8 +59,8 @@
               </select>
             </div>
 
-            <div>
-              <label for="subject-input">Subject</label>
+            <div class="subject-container">
+              <label for="subject-input" class="label-input">Subject</label>
               <select name="subject-input" id="subject-input">
                 <option value="landing-pages">Building landing pages</option>
                 <option value="erp-system">Building ERP systems</option>
@@ -58,13 +69,17 @@
             </div>
           </div>
 
-          <div>
-            <label for="message-textarea">Message</label>
-            <textarea name="message-textarea" id="message-textarea"></textarea>
+          <div class="message-container">
+            <label for="message-textarea" class="label-input">Message</label>
+            <textarea
+              name="message-textarea"
+              id="message-textarea"
+              placeholder="50 - 100 employees"
+            ></textarea>
           </div>
 
-          <div>
-            <input type="submit" value="Contact Sales" />
+          <div class="submit-container">
+            <input type="submit" value="Contact Sales" id="submit-input" />
           </div>
         </form>
       </div>
